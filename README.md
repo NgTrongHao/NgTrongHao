@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-# 💫About Me :
+# 💫 About Me :
 🌱 I’m currently learning Spring, Go, NestJS, ReactNative, Software Design and Architecture
 
 ## 🌐Socials
