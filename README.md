@@ -14,13 +14,15 @@
 ![](https://github-readme-stats.vercel.app/api?username=NgTrongHao&hide_border=true&include_all_commits=false&count_private=false&theme=transparent)
 
 <!-- Top Languages -->
+
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=NgTrongHao&hide_border=true&include_all_commits=false&count_private=false&layout=compact&theme=transparent)
 
-
 <!-- GitHub Streak -->
-![](https://github-readme-streak-stats.herokuapp.com/?user=NgTrongHao&hide_border=true&theme=transparent)
+
+![](https://streak-stats.demolab.com/?user=NgTrongHao&hide_border=true&background=00000000)
 
 ---
 
 <!-- Profile Views -->
+
 [![](https://visitcount.itsvg.in/api?id=NgTrongHao&icon=0&color=1)](https://visitcount.itsvg.in)
