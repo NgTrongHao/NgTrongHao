@@ -16,15 +16,11 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NgTrongHao&hide_border=true&include_all_commits=false&count_private=false&layout=compact&theme=transparent" height="165" />
 </p>
 
+<br/>
 <!-- GitHub Streak -->
-<p>
-  <img src="https://streak-stats.demolab.com/?user=NgTrongHao&hide_border=true" />
-</p>
+![](https://github-readme-streak-stats.herokuapp.com/?user=NgTrongHao&hide_border=true)
 
 ---
-
 <!-- Profile Views -->
-<p>
-  <img src="https://visitcount.itsvg.in/api?id=NgTrongHao&icon=0&color=1" />
-</p>
+[![](https://visitcount.itsvg.in/api?id=NgTrongHao&icon=0&color=1)](https://visitcount.itsvg.in)
 
