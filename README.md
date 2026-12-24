@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 # 💫About Me :
-🌱 I’m currently learning Spring, NestJS, Go, ReactNative, Software Design and Architecture
+🌱 I’m currently learning Spring, Go, NestJS, ReactNative, Software Design and Architecture
 
 ## 🌐Socials
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/ng.toho08) 
@@ -16,11 +16,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NgTrongHao&hide_border=true&include_all_commits=false&count_private=false&layout=compact&theme=transparent" height="165" />
 </p>
 
-<br/>
-<!-- GitHub Streak -->
-![](https://github-readme-streak-stats.herokuapp.com/?user=NgTrongHao&hide_border=true)
+![](https://streak-stats.demolab.com/?user=NgTrongHao&hide_border=true&background=00000000)
 
 ---
-<!-- Profile Views -->
-[![](https://visitcount.itsvg.in/api?id=NgTrongHao&icon=0&color=1)](https://visitcount.itsvg.in)
 
+[![](https://visitcount.itsvg.in/api?id=NgTrongHao&icon=0&color=1)](https://visitcount.itsvg.in)
